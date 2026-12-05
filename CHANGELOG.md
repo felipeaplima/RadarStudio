@@ -2,6 +2,35 @@
 
 All notable changes to RadarStudio.
 
+## 1.13 — 2026-12-05
+
+- **Two radars.** Label each radar A or B (one phone with the Bridge app per radar, or the PC's own radar). The screen can show only the highest speed, each radar has its own status bar, and DV/VS Sync flags serves where they differ by more than 15%.
+- **Several radar CSVs.** DV/VS Sync takes up to 4 files, aligns their clocks and lets you choose the radar per set and team.
+- **Easier review.** Hover a serve's Δs to see the readings around it; Review speeds sits under the video.
+- **Window speed** in DV/VS Sync is the fastest reading by default; ignoring radar noise is now an option.
+- **Serve key window** is now 2 s by default (your own value is remembered).
+- **Fixes:** phone readings were saved twice in the log; updating failed with "DeleteFile failed; code 5" while the app was open.
+
+## 1.12 — 2026-11-10
+
+- **Portuguese and Italian.** The whole app, installer and guide.
+- **Serve report (PDF)** by serve type, with logo, colors and title.
+- **Radar background noise** is ignored by default when picking each serve's speed.
+- **Remove speeds** from a scout, and optional **Auto-P** for weak jump serves.
+- **Wider results** layout, and fixes for downloads and the update check.
+
+## 1.11 — 2026-10-27
+
+- **Better connection between two PCs** on weak Wi-Fi: the S key is re-sent, drops are detected and reconnected faster, and problems are written to a network log.
+- **DV/VS Sync** flags serves typed far from the real serve moment in the video.
+
+## 1.10 — 2026-10-21
+
+- **Training scouts** with no match date now load.
+- **DV/VS Sync** also reads RadarStudio's own exported CSV.
+- **Speed on video** handles full matches and keeps the original bitrate.
+- Fewer antivirus false positives.
+
 ## 1.9 — 2026-10-13
 
 - **Speed on video.** A new page burns each serve's speed into your match video — a short serves reel or the full game. The video must be on this PC; ffmpeg downloads itself on first use.
