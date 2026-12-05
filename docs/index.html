@@ -313,6 +313,38 @@
   </div>
 </div></section>
 
+<section id="bridge" class="alt"><div class="wrap">
+<style>
+  .gold-badge{display:inline-block;background:#d9a514;color:#231a00;font-weight:800;font-size:13px;padding:4px 14px;border-radius:999px;margin-bottom:12px}
+  .gold-box{border:2px solid #d9a514;border-radius:18px;background:var(--panel);padding:26px;max-width:940px;margin:0 auto}
+  .gold-flow{display:flex;align-items:stretch;justify-content:center;gap:10px}
+  .gold-node{flex:1;border:1px solid var(--border);border-radius:14px;padding:16px 10px;text-align:center}
+  .gold-node .ic{font-size:30px;line-height:1.3}
+  .gold-node b{display:block}
+  .gold-node span{display:block;font-size:13px;opacity:.72}
+  .gold-link{display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:13px;color:#b8860b;min-width:84px}
+  .gold-link i{font-style:normal;font-size:24px;line-height:1}
+  .gold-pts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0 0}
+  .gold-pts div{font-size:14.5px}
+  .gold-same{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 0;padding:0;list-style:none}
+  .gold-same li{border:1px solid var(--border);border-radius:999px;padding:6px 13px;font-size:13.5px}
+  @media(max-width:720px){.gold-flow{flex-direction:column}.gold-link i{transform:rotate(90deg)}.gold-pts{grid-template-columns:1fr}.gold-box{padding:18px}}
+</style>
+  <div class="sec-head">
+    <span class="gold-badge">🥇 Gold option</span>
+    <h2>Radar far away? Leave a phone next to it</h2>
+    <p>Put the radar where serves read best and the PC where you work. An Android phone links the two, with no cable and no second computer.</p>
+  </div>
+  <div class="gold-box">
+    <div class="gold-flow"><div class="gold-node"><div class="ic">📡</div><b>Radar</b><span>where it reads best</span></div><div class="gold-link">Bluetooth<i>→</i></div><div class="gold-node"><div class="ic">📱</div><b>Android phone</b><span>next to the radar</span></div><div class="gold-link">Wi-Fi<i>→</i></div><div class="gold-node"><div class="ic">💻</div><b>Your scouting PC</b><span>running RadarStudio</span></div></div>
+    <div class="gold-pts"><div><b>No cable, no second PC</b><br>No USB lead across the gym and no extra laptop at courtside.</div><div><b>Wi-Fi covers the distance</b><br>Bluetooth only has to get from the radar to the phone. Your network does the rest.</div><div><b>Discreet and reliable</b><br>Works with the screen off and sends the time of the reading, not the time it arrived.</div></div>
+    <p style="text-align:center;font-weight:700;margin:24px 0 0">And everything works the same:</p>
+    <ul class="gold-same"><li>⌨️ Serve marking with the S key</li><li>📝 Speed in the custom code</li><li>🎥 Speed on the video</li><li>📺 OBS overlay</li><li>🏟️ Hall on the big screen</li><li>🌐 Internet sharing (Cloudflare)</li><li>🅰️🅱️ Two radars, one phone each</li></ul>
+    <p style="text-align:center;margin:24px 0 10px"><a class="btn btn-primary" href="https://github.com/felipeaplima/RadarStudio/releases/download/bridge-v0.3.2/RadarStudioBridge-0.3.2.apk">⬇ Download the Bridge app (Android, Beta)</a></p>
+    <p style="text-align:center;font-size:13px;opacity:.72;margin:0">Android 7 or later · licensed RadarStudio on the PC · phone and PC on the same Wi-Fi (not the guest one) · allow installing from this source · iPhone in development</p>
+  </div>
+</div></section>
+
 <section id="setups"><div class="wrap">
   <div class="sec-head">
     <h2>Suggested setups</h2>
@@ -320,9 +352,9 @@
   </div>
   <div class="grid">
     <div class="feat"><div class="ic">📡</div><h3>Scouting far from the court</h3>
-      <p>More than ~18 m from the serve line — beyond Bluetooth range. Put a computer next to the radar and connect it by <b>USB or Bluetooth</b>. It can be your own machine, or your <b>capture PC</b>, which then sends the speeds over the network to your scouting laptop — with every speed already embedded in the video.</p></div>
+      <p><b>🥇 Gold option:</b> an Android phone next to the radar sends the speeds over Wi-Fi (<a href="#bridge">see above</a>).<br><br>More than ~18 m from the serve line — beyond Bluetooth range. Put a computer next to the radar and connect it by <b>USB or Bluetooth</b>. It can be your own machine, or your <b>capture PC</b>, which then sends the speeds over the network to your scouting laptop — with every speed already embedded in the video.</p></div>
     <div class="feat"><div class="ic">📱</div><h3>Scouting from the bench or near the court</h3>
-      <p><b>a) Phone bridge (recommended):</b> connect the radar to an <b>Android phone</b> (iOS in development) and it sends every speed over <b>Wi-Fi</b> — more stable than Bluetooth at a distance. You keep all the data and control the recording from your scouting computer.<br><br>
+      <p><b>a) 🥇 Phone bridge (gold option):</b> connect the radar to an <b>Android phone</b> (iOS in development) and it sends every speed over <b>Wi-Fi</b> — more stable than Bluetooth at a distance. You keep all the data and control the recording from your scouting computer.<br><br>
       <b>b) Second laptop:</b> connect the radar to a laptop (your capture PC or a third one) and link it to your scouting laptop. You control everything from there.</p></div>
     <div class="feat"><div class="ic">🎬</div><h3>Couldn't overlay it live? No problem</h3>
       <p>Just sync RadarStudio's speed log with your scout — each speed lands in the serve's <b>custom code</b> — and add them to the video afterwards.</p></div>
@@ -343,7 +375,7 @@
   </div>
   <div class="grid">
     <div class="feat"><div class="ic">🍎</div><h3>Mac app</h3><p>A native version of RadarStudio for macOS — not Windows-only anymore.</p></div>
-    <div class="feat"><div class="ic">📲</div><h3>Phone app <span style="display:inline-block;background:var(--accent);color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle;letter-spacing:.3px">Beta</span></h3><p>Reads the Pocket Radar over Bluetooth and sends the speed over Wi-Fi, so you can keep the radar far from the scouting computer — no second PC. Available now in beta.</p></div>
+    <div class="feat"><div class="ic">📲</div><h3>iPhone app</h3><p>Bridge for Android is already available in beta. The iPhone version is in development.</p></div>
   </div>
 </div></section>
 
