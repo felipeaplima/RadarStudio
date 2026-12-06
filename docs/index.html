@@ -92,6 +92,10 @@
   @media(max-width:520px){.grid{grid-template-columns:1fr}}
   .feat{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:24px}
   .feat .ic{width:42px;height:42px;border-radius:11px;background:rgba(24,148,168,.14);display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:22px}
+  .ico{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+  .feat .ic{color:var(--accent)}
+  .gold-node .ic .ico{width:32px;height:32px;margin:0 auto;color:var(--accent)}
+  .themebtn .ico{width:17px;height:17px}
   .feat h3{font-size:17px;margin-bottom:7px}
   .feat p{color:var(--muted);font-size:14.5px}
 
@@ -217,7 +221,7 @@
         </svg>
       </a>
     </span>
-    <button class="themebtn" id="themeBtn" onclick="toggleTheme()" aria-label="Light / dark" title="Light / dark">🌙</button>
+    <button class="themebtn" id="themeBtn" onclick="toggleTheme()" aria-label="Light / dark" title="Light / dark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <a href="#buy" class="btn btn-primary">Buy</a>
   </div>
 </div></nav>
@@ -226,7 +230,7 @@
   <div>
     <span class="eyebrow">For volleyball • Pocket Radar Smart Coach</span>
     <h1>Serve speed <em>on screen, on your stream and in your scouting software.</em></h1>
-    <p class="lead">RadarStudio reads your Pocket Radar in real time and turns every reading into a scoreboard on screen, an OBS overlay and a speed mark in your scouting software — without typing anything.</p>
+    <p class="lead">RadarStudio reads your Pocket Radar in real time and turns every reading into a scoreboard on screen, an OBS overlay and a speed mark in your scouting software, without typing anything.</p>
     <div class="hero-cta">
       <a href="#trial" class="btn btn-primary">Try 7 days free</a>
       <a href="#buy" class="btn btn-ghost">See pricing</a>
@@ -248,15 +252,15 @@
 <section id="features"><div class="wrap">
   <div class="sec-head">
     <h2>Every speed record, on your screen</h2>
-    <p>One tool, many outputs — from the court to streaming.</p>
+    <p>One tool, many outputs, from the court to streaming.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">📡</div><h3>Real-time reading</h3><p>Connects to the Pocket Radar Smart Coach over USB, Bluetooth or network and shows the speed the moment it happens.</p></div>
-    <div class="feat"><div class="ic">🖥️</div><h3>Multiple display layouts</h3><p>Speedometer, scoreboard, pop-up or last speeds stacked. Pick the look and send it to a second screen or the big screen.</p></div>
-    <div class="feat"><div class="ic">🎥</div><h3>OBS overlay</h3><p>A transparent layer ready for streaming, with the option to show only serve speeds.</p></div>
-    <div class="feat"><div class="ic">🏐</div><h3>Scouting software integration</h3><p>Press S and the serve is marked with its speed — even from another computer on the same network. Then just sync with your scouting software and it goes straight into the custom field.</p></div>
-    <div class="feat"><div class="ic">📱</div><h3>Phone scoreboard</h3><p>Open the scoreboard on your phone on the same network and follow from anywhere in the gym.</p></div>
-    <div class="feat"><div class="ic">📈</div><h3>History & records</h3><p>Every reading is saved, with the session record. Delete readings with interference so they don't spoil the ranking.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></div><h3>Real-time reading</h3><p>Connects to the Pocket Radar Smart Coach over USB, Bluetooth or network and shows the speed the moment it happens.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Multiple display layouts</h3><p>Speedometer, scoreboard, pop-up or last speeds stacked. Pick the look and send it to a second screen or the big screen.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h3>OBS overlay</h3><p>A transparent layer ready for streaming, with the option to show only serve speeds.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9.5 4v3h5V4M9.5 14l2 2 3.5-4"/></svg></div><h3>Scouting software integration</h3><p>Press S and the serve is marked with its speed, even from another computer on the same network. Then just sync with your scouting software and it goes straight into the custom field.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><h3>Phone scoreboard</h3><p>Open the scoreboard on your phone on the same network and follow from anywhere in the gym.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-9M10 20V5M16 20v-6M2.5 21h19"/></svg></div><h3>History & records</h3><p>Every reading is saved, with the session record. Delete readings with interference so they don't spoil the ranking.</p></div>
   </div>
 </div></section>
 
@@ -268,7 +272,7 @@
   <div class="showcase">
     <div class="shot">
       <div class="shot-img"><img src="img/shot-display.webp" alt="Four RadarStudio display layouts"></div>
-      <div class="shot-txt"><h3>Live on the big screen</h3><p>The speed, big and clear — pick a layout and send it to a second monitor or the gym's screen.</p></div>
+      <div class="shot-txt"><h3>Live on the big screen</h3><p>The speed, big and clear, pick a layout and send it to a second monitor or the gym's screen.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-obs.webp" alt="Serve speed overlaid on a live broadcast in OBS"></div>
@@ -276,11 +280,11 @@
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-phone.png" alt="Speed scoreboard on a phone"></div>
-      <div class="shot-txt"><h3>On any phone or tablet</h3><p>Open the scoreboard on any device on the same network — no install, just a link.</p></div>
+      <div class="shot-txt"><h3>On any phone or tablet</h3><p>Open the scoreboard on any device on the same network, no install, just a link.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-scout.png" alt="DV/VS Sync page writing serve speeds into the scout"></div>
-      <div class="shot-txt"><h3>Into your scout</h3><p>Match each serve's speed by time and write it into your DataVolley or VolleyStation file — automatically.</p></div>
+      <div class="shot-txt"><h3>Into your scout</h3><p>Match each serve's speed by time and write it into your DataVolley or VolleyStation file, automatically.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img">
@@ -292,11 +296,11 @@
           </div>
         </div>
       </div>
-      <div class="shot-txt"><h3>On every screen — even over the internet</h3><p>Share the "Last serve" badge through a link and any screen with an internet connection shows the exact speed your analyst is capturing with the radar. The whole arena — the big screen, the broadcast, anyone's phone — sees each serve in real time.</p></div>
+      <div class="shot-txt"><h3>On every screen, even over the internet</h3><p>Share the "Last serve" badge through a link and any screen with an internet connection shows the exact speed your analyst is capturing with the radar. The whole arena (the big screen, the broadcast, anyone's phone) sees each serve in real time.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-burn.webp" alt="Serve speed burned into a match video"></div>
-      <div class="shot-txt"><h3>Serve speed on your video</h3><p>Turn your match footage into a video with every serve's speed printed on it — and if you couldn't record the video with the speeds already embedded, you can add every one afterwards onto the original video — ready to post and share.</p></div>
+      <div class="shot-txt"><h3>Serve speed on your video</h3><p>Turn your match footage into a video with every serve's speed printed on it, and if you couldn't record the video with the speeds already embedded, you can add every one afterwards onto the original video, ready to post and share.</p></div>
     </div>
   </div>
 </div></section>
@@ -308,7 +312,7 @@
   </div>
   <div class="steps">
     <div class="step"><h3>Connect the radar</h3><p>Plug the Pocket Radar into your computer via USB, Bluetooth or network. RadarStudio detects it automatically.</p></div>
-    <div class="step"><h3>Choose the output</h3><p>On-screen display, OBS overlay, phone scoreboard or a mark in your scouting software — or all at once.</p></div>
+    <div class="step"><h3>Choose the output</h3><p>On-screen display, OBS overlay, phone scoreboard or a mark in your scouting software, or all at once.</p></div>
     <div class="step"><h3>Play</h3><p>Every serve shows instantly. The built-in guide (English and Portuguese) walks you through every detail.</p></div>
   </div>
 </div></section>
@@ -339,7 +343,7 @@
   <line x1="250" y1="130" x2="378" y2="194" style="stroke:var(--accent)" stroke-width="3.5" marker-end="url(#rdA)"/>
   <line x1="410" y1="130" x2="378" y2="194" style="stroke:var(--muted)" stroke-width="1" stroke-dasharray="3 3"/>
   <rect x="22" y="12" width="56" height="36" rx="9" style="fill:var(--panel2);stroke:var(--accent)" stroke-width="2"/>
-  <text x="50" y="37" text-anchor="middle" font-size="20">📡</text>
+  <g transform="translate(36 18) scale(1.17)" fill="none" style="stroke:var(--accent)" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></g>
   <text x="50" y="66" text-anchor="middle" style="fill:var(--muted)" font-size="13">radar</text>
   <circle cx="250" cy="130" r="9" style="fill:var(--panel2);stroke:var(--text)" stroke-width="2"/>
   <text x="250" y="112" text-anchor="middle" style="fill:var(--muted)" font-size="13">serve</text>
@@ -349,11 +353,11 @@
     <p>But it only feels the part of the movement that points at it. If the serve flies <b>straight</b> to or from the radar, it reads the real speed. If it flies <b>across</b> the radar, it reads <b>less</b> than the real speed, never more.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">🎯</div><h3>Behind the server</h3><p>Put the radar behind the end line, lined up with the serve. Not at the side of the court.</p><div class="rd-app"><b>With the Bridge:</b> the phone stays next to the radar, so you can put it exactly there, with no cable to worry about.</div></div>
-    <div class="feat"><div class="ic">📏</div><h3>As far back as it still reads</h3><p>The farther back, the straighter the serve looks to the radar, and the more accurate the number. Move it back until it starts to miss serves, then come a little closer. Try it in the warm-up.</p><div class="rd-app"><b>With the Bridge:</b> Bluetooth only has to go from the radar to the phone, a few metres. Your gym's Wi-Fi takes the speed to the computer.</div></div>
-    <div class="feat"><div class="ic">🧱</div><h3>Out of the way, nothing in front</h3><p>Keep it away from players and balls, steady on a tripod, with nobody crossing in front of it. Anything that moves in front of the radar can show up as a reading.</p><div class="rd-app"><b>With RadarStudio:</b> every reading is saved and you tap <b>S</b> on the serve. Only that one goes to the screen, the video and your scout.</div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h14M13 7l5 5-5 5M3 5v14"/></svg></div><h3>Behind the server</h3><p>Put the radar behind the end line, lined up with the serve. Not at the side of the court.</p><div class="rd-app"><b>With the Bridge:</b> the phone stays next to the radar, so you can put it exactly there, with no cable to worry about.</div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1.5"/><path d="M6 8v3M10 8v4M14 8v3M18 8v4"/></svg></div><h3>As far back as it still reads</h3><p>The farther back, the straighter the serve looks to the radar, and the more accurate the number. Move it back until it starts to miss serves, then come a little closer. Try it in the warm-up.</p><div class="rd-app"><b>With the Bridge:</b> Bluetooth only has to go from the radar to the phone, a few metres. Your gym's Wi-Fi takes the speed to the computer.</div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/></svg></div><h3>Out of the way, nothing in front</h3><p>Keep it away from players and balls, steady on a tripod, with nobody crossing in front of it. Anything that moves in front of the radar can show up as a reading.</p><div class="rd-app"><b>With RadarStudio:</b> every reading is saved and you tap <b>S</b> on the serve. Only that one goes to the screen, the video and your scout.</div></div>
   </div>
-  <div class="rd-end"><p>The phone next to the radar, the radar where it reads best, the computer where you scout. That is the gold option just below.</p><a class="btn btn-primary" href="#bridge">See the gold option ↓</a></div>
+  <div class="rd-end"><p>The phone next to the radar, the radar where it reads best, the computer where you scout. That is the gold option just below.</p><a class="btn btn-primary" href="#bridge">See the gold option</a></div>
 </div></section>
 
 <section id="bridge" class="alt"><div class="wrap">
@@ -374,16 +378,16 @@
   @media(max-width:720px){.gold-flow{flex-direction:column}.gold-link i{transform:rotate(90deg)}.gold-pts{grid-template-columns:1fr}.gold-box{padding:18px}}
 </style>
   <div class="sec-head">
-    <span class="gold-badge">🥇 Gold option</span>
+    <span class="gold-badge">Gold option</span>
     <h2>Radar far away? Leave a phone next to it</h2>
     <p>Put the radar where serves read best and the PC where you work. An Android phone links the two, with no cable and no second computer.</p>
   </div>
   <div class="gold-box">
-    <div class="gold-flow"><div class="gold-node"><div class="ic">📡</div><b>Radar</b><span>where it reads best</span></div><div class="gold-link">Bluetooth<i>→</i></div><div class="gold-node"><div class="ic">📱</div><b>Android phone</b><span>next to the radar</span></div><div class="gold-link">Wi-Fi<i>→</i></div><div class="gold-node"><div class="ic">💻</div><b>Your scouting PC</b><span>running RadarStudio</span></div></div>
+    <div class="gold-flow"><div class="gold-node"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></div><b>Radar</b><span>where it reads best</span></div><div class="gold-link">Bluetooth<i>→</i></div><div class="gold-node"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><b>Android phone</b><span>next to the radar</span></div><div class="gold-link">Wi-Fi<i>→</i></div><div class="gold-node"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 20h20"/></svg></div><b>Your scouting PC</b><span>running RadarStudio</span></div></div>
     <div class="gold-pts"><div><b>No cable, no second PC</b><br>No USB lead across the gym and no extra laptop at courtside.</div><div><b>Wi-Fi covers the distance</b><br>Bluetooth only has to get from the radar to the phone. Your network does the rest.</div><div><b>Discreet and reliable</b><br>Works with the screen off and sends the time of the reading, not the time it arrived.</div></div>
     <p style="text-align:center;font-weight:700;margin:24px 0 0">And everything works the same:</p>
-    <ul class="gold-same"><li>⌨️ Serve marking with the S key</li><li>📝 Speed in the custom code</li><li>🎥 Speed on the video</li><li>📺 OBS overlay</li><li>🏟️ Hall on the big screen</li><li>🌐 Internet sharing (Cloudflare)</li><li>🅰️🅱️ Two radars, one phone each</li></ul>
-    <p style="text-align:center;margin:24px 0 10px"><a class="btn btn-primary" href="https://github.com/felipeaplima/RadarStudio/releases/download/bridge-v0.3.2/RadarStudioBridge-0.3.2.apk">⬇ Download the Bridge app (Android, Beta)</a></p>
+    <ul class="gold-same"><li>Serve marking with the S key</li><li>Speed in the custom code</li><li>Speed on the video</li><li>OBS overlay</li><li>Hall on the big screen</li><li>Internet sharing (Cloudflare)</li><li>Two radars, one phone each</li></ul>
+    <p style="text-align:center;margin:24px 0 10px"><a class="btn btn-primary" href="https://github.com/felipeaplima/RadarStudio/releases/download/bridge-v0.3.2/RadarStudioBridge-0.3.2.apk">Download the Bridge app (Android, Beta)</a></p>
     <p style="text-align:center;font-size:13px;opacity:.72;margin:0">Android 7 or later · licensed RadarStudio on the PC · phone and PC on the same Wi-Fi (not the guest one) · allow installing from this source · iPhone in development</p>
   </div>
 </div></section>
@@ -394,38 +398,38 @@
     <p>A few steps, barely any change to your match day.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">📡</div><h3>Scouting far from the court</h3>
-      <p><b>🥇 Gold option:</b> an Android phone next to the radar sends the speeds over Wi-Fi (<a href="#bridge">see above</a>).<br><br>More than ~18 m from the serve line — beyond Bluetooth range. Put a computer next to the radar and connect it by <b>USB or Bluetooth</b>. It can be your own machine, or your <b>capture PC</b>, which then sends the speeds over the network to your scouting laptop — with every speed already embedded in the video.</p></div>
-    <div class="feat"><div class="ic">📱</div><h3>Scouting from the bench or near the court</h3>
-      <p><b>a) 🥇 Phone bridge (gold option):</b> connect the radar to an <b>Android phone</b> (iOS in development) and it sends every speed over <b>Wi-Fi</b> — more stable than Bluetooth at a distance. You keep all the data and control the recording from your scouting computer.<br><br>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg></div><h3>Scouting far from the court</h3>
+      <p><b>Gold option:</b> an Android phone next to the radar sends the speeds over Wi-Fi (<a href="#bridge">see above</a>).<br><br>More than ~18 m from the serve line, beyond Bluetooth range. Put a computer next to the radar and connect it by <b>USB or Bluetooth</b>. It can be your own machine, or your <b>capture PC</b>, which then sends the speeds over the network to your scouting laptop, with every speed already embedded in the video.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><h3>Scouting from the bench or near the court</h3>
+      <p><b>a) Phone bridge (gold option):</b> connect the radar to an <b>Android phone</b> (iOS in development) and it sends every speed over <b>Wi-Fi</b>, more stable than Bluetooth at a distance. You keep all the data and control the recording from your scouting computer.<br><br>
       <b>b) Second laptop:</b> connect the radar to a laptop (your capture PC or a third one) and link it to your scouting laptop. You control everything from there.</p></div>
-    <div class="feat"><div class="ic">🎬</div><h3>Couldn't overlay it live? No problem</h3>
-      <p>Just sync RadarStudio's speed log with your scout — each speed lands in the serve's <b>custom code</b> — and add them to the video afterwards.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></div><h3>Couldn't overlay it live? No problem</h3>
+      <p>Just sync RadarStudio's speed log with your scout, each speed lands in the serve's <b>custom code</b>, and add them to the video afterwards.</p></div>
   </div>
   <p style="text-align:center;font-weight:700;margin:34px 0 14px">In a few steps you get:</p>
   <ul style="list-style:none;padding:0;max-width:820px;margin:0 auto;display:grid;gap:10px">
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>📈 Every serve speed recorded</b> — with wrong readings (attacks, interference) filtered out.</li>
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>📝 Every speed written into the custom code automatically</b> — with the chance to review each one.</li>
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>🎥 The speed added to the match video</b> — so everyone has it without opening a scout file or a report.</li>
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>📣 Easy to share</b> — on a big screen at practice, or, for matches, a dedicated overlay that lets the whole arena see the serve speeds, over the internet.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>Every serve speed recorded</b><br>With wrong readings (attacks, interference) filtered out.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>Every speed written into the custom code automatically</b><br>With the chance to review each one.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>The speed added to the match video</b><br>So everyone has it without opening a scout file or a report.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>Easy to share</b><br>On a big screen at practice, or, for matches, a dedicated overlay that lets the whole arena see the serve speeds, over the internet.</li>
   </ul>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
   <div class="sec-head">
     <h2>What's coming next</h2>
-    <p>RadarStudio keeps growing — new features reach your license as they ship, at no extra cost.</p>
+    <p>RadarStudio keeps growing. New features reach your license as they ship, at no extra cost.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">🍎</div><h3>Mac app</h3><p>A native version of RadarStudio for macOS — not Windows-only anymore.</p></div>
-    <div class="feat"><div class="ic">📲</div><h3>iPhone app</h3><p>Bridge for Android is already available in beta. The iPhone version is in development.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 20h20"/></svg></div><h3>Mac app</h3><p>A native version of RadarStudio for macOS, not Windows-only anymore.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><h3>iPhone app</h3><p>Bridge for Android is already available in beta. The iPhone version is in development.</p></div>
   </div>
 </div></section>
 
 <section id="trial"><div class="wrap">
   <div class="sec-head">
     <h2>Try it free for 7 days</h2>
-    <p>Tell us a bit about your team and we'll email you a 7-day activation code — no payment, no card.</p>
+    <p>Tell us a bit about your team and we'll email you a 7-day activation code, no payment, no card.</p>
   </div>
   <div class="trial-grid">
     <div class="trial-copy">
@@ -475,7 +479,7 @@
     <p class="pay-note">After your payment is confirmed, you'll get your activation code by email (usually within a few hours). Questions? <a href="mailto:Felipeaplima@outlook.com">Contact us</a>.</p>
   </div>
   <details class="postbuy">
-    <summary>✅ Already paid? Get your activation code</summary>
+    <summary>Already paid? Get your activation code</summary>
     <form class="trial-form" id="buyForm">
       <label>Your name<input name="name" required autocomplete="name"></label>
       <label>Club / team<input name="club" required></label>
@@ -490,13 +494,13 @@
 <section id="faq"><div class="wrap">
   <div class="sec-head"><h2>Frequently asked questions</h2></div>
   <div class="faq">
-    <details><summary>How does activation work?</summary><p>After you buy, you get a code by email. Open RadarStudio, enter the code on the activation screen and you're set — it's tied to that computer.</p></details>
+    <details><summary>How does activation work?</summary><p>After you buy, you get a code by email. Open RadarStudio, enter the code on the activation screen and you're set, it's tied to that computer.</p></details>
     <details><summary>Does it work offline?</summary><p>Yes. Once activated, the app runs without internet for several days; it revalidates your license automatically when you're back online.</p></details>
     <details><summary>What equipment do I need?</summary><p>A Windows computer and a Pocket Radar Smart Coach. You can connect by USB cable, Bluetooth or network.</p></details>
-    <details><summary>How many computers can I use?</summary><p>Each license works on up to 2 computers — handy when you use one PC at the radar and another for scouting. Need more machines? Just add another license.</p></details>
+    <details><summary>How many computers can I use?</summary><p>Each license works on up to 2 computers, handy when you use one PC at the radar and another for scouting. Need more machines? Just add another license.</p></details>
     <details><summary>What about renewal?</summary><p>The license lasts 1 year. Near expiry we'll remind you to renew and keep the app running.</p></details>
-    <details><summary>I changed computers, now what?</summary><p>No problem — just contact us and we'll release activation on the new machine.</p></details>
-    <details><summary>Windows flagged it as a threat — is it safe?</summary><p>Yes. It's a false positive from an antivirus machine-learning heuristic — common for small, unsigned apps that read a key and run a local web server. RadarStudio does nothing malicious. If flagged, allow or restore it in Windows Security → Virus &amp; threat protection → Protection history.</p></details>
+    <details><summary>I changed computers, now what?</summary><p>No problem, just contact us and we'll release activation on the new machine.</p></details>
+    <details><summary>Windows flagged it as a threat. Is it safe?</summary><p>Yes. It's a false positive from an antivirus machine-learning heuristic, common for small, unsigned apps that read a key and run a local web server. RadarStudio does nothing malicious. If flagged, allow or restore it in Windows Security → Virus &amp; threat protection → Protection history.</p></details>
   </div>
 </div></section>
 
@@ -511,15 +515,16 @@
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
 
+var MOON='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',SUN='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
 function toggleTheme(){
   var dark=document.documentElement.getAttribute('data-theme')==='dark';
   if(dark) document.documentElement.removeAttribute('data-theme');
   else document.documentElement.setAttribute('data-theme','dark');
   try{localStorage.setItem('rs-theme', dark?'light':'dark');}catch(e){}
-  var b=document.getElementById('themeBtn'); if(b) b.textContent=dark?'🌙':'☀️';
+  var b=document.getElementById('themeBtn'); if(b) b.innerHTML=dark?MOON:SUN;
 }
 (function(){var d=document.documentElement.getAttribute('data-theme')==='dark';
-  var b=document.getElementById('themeBtn'); if(b) b.textContent=d?'☀️':'🌙';})();
+  var b=document.getElementById('themeBtn'); if(b) b.innerHTML=d?SUN:MOON;})();
 
 /* Free-trial lead form -> Google Apps Script (same web app as the license).
    Paste your Apps Script /exec URL below. */

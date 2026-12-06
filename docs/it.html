@@ -92,6 +92,10 @@
   @media(max-width:520px){.grid{grid-template-columns:1fr}}
   .feat{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:24px}
   .feat .ic{width:42px;height:42px;border-radius:11px;background:rgba(24,148,168,.14);display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:22px}
+  .ico{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+  .feat .ic{color:var(--accent)}
+  .gold-node .ic .ico{width:32px;height:32px;margin:0 auto;color:var(--accent)}
+  .themebtn .ico{width:17px;height:17px}
   .feat h3{font-size:17px;margin-bottom:7px}
   .feat p{color:var(--muted);font-size:14.5px}
 
@@ -217,7 +221,7 @@
         </svg>
       </a>
     </span>
-    <button class="themebtn" id="themeBtn" onclick="toggleTheme()" aria-label="Chiaro / scuro" title="Chiaro / scuro">🌙</button>
+    <button class="themebtn" id="themeBtn" onclick="toggleTheme()" aria-label="Chiaro / scuro" title="Chiaro / scuro"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <a href="#buy" class="btn btn-primary">Acquista</a>
   </div>
 </div></nav>
@@ -226,7 +230,7 @@
   <div>
     <span class="eyebrow">Per la pallavolo • Pocket Radar Smart Coach</span>
     <h1>Velocità di battuta <em>sullo schermo, nella diretta e nel tuo software di scouting.</em></h1>
-    <p class="lead">RadarStudio legge il tuo Pocket Radar in tempo reale e trasforma ogni lettura in un tabellone sullo schermo, un overlay per OBS e un dato di velocità nel tuo software di scouting — senza digitare nulla.</p>
+    <p class="lead">RadarStudio legge il tuo Pocket Radar in tempo reale e trasforma ogni lettura in un tabellone sullo schermo, un overlay per OBS e un dato di velocità nel tuo software di scouting, senza digitare nulla.</p>
     <div class="hero-cta">
       <a href="#trial" class="btn btn-primary">Prova 7 giorni gratis</a>
       <a href="#buy" class="btn btn-ghost">Vedi i prezzi</a>
@@ -248,15 +252,15 @@
 <section id="features"><div class="wrap">
   <div class="sec-head">
     <h2>Ogni velocità registrata, sul tuo schermo</h2>
-    <p>Uno strumento, tante uscite — dal campo allo streaming.</p>
+    <p>Uno strumento, tante uscite, dal campo allo streaming.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">📡</div><h3>Lettura in tempo reale</h3><p>Si collega al Pocket Radar Smart Coach via USB, Bluetooth o rete e mostra la velocità nell'istante in cui accade.</p></div>
-    <div class="feat"><div class="ic">🖥️</div><h3>Diversi layout di visualizzazione</h3><p>Tachimetro, tabellone, pop-up o ultime velocità in pila. Scegli lo stile e invialo a un secondo schermo o al maxischermo.</p></div>
-    <div class="feat"><div class="ic">🎥</div><h3>Overlay per OBS</h3><p>Un livello trasparente pronto per lo streaming, con l'opzione di mostrare solo le velocità delle battute.</p></div>
-    <div class="feat"><div class="ic">🏐</div><h3>Integrazione con il software di scouting</h3><p>Premi S e la battuta viene registrata con la sua velocità — anche da un altro computer sulla stessa rete. Poi basta sincronizzare con il tuo software di scouting e il dato entra direttamente nel campo custom.</p></div>
-    <div class="feat"><div class="ic">📱</div><h3>Tabellone sul telefono</h3><p>Apri il tabellone sul telefono nella stessa rete e segui da qualsiasi punto del palazzetto.</p></div>
-    <div class="feat"><div class="ic">📈</div><h3>Storico e record</h3><p>Ogni lettura viene salvata, con il record della sessione. Elimina le letture con interferenze così non falsano la classifica.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></div><h3>Lettura in tempo reale</h3><p>Si collega al Pocket Radar Smart Coach via USB, Bluetooth o rete e mostra la velocità nell'istante in cui accade.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Diversi layout di visualizzazione</h3><p>Tachimetro, tabellone, pop-up o ultime velocità in pila. Scegli lo stile e invialo a un secondo schermo o al maxischermo.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h3>Overlay per OBS</h3><p>Un livello trasparente pronto per lo streaming, con l'opzione di mostrare solo le velocità delle battute.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9.5 4v3h5V4M9.5 14l2 2 3.5-4"/></svg></div><h3>Integrazione con il software di scouting</h3><p>Premi S e la battuta viene registrata con la sua velocità, anche da un altro computer sulla stessa rete. Poi basta sincronizzare con il tuo software di scouting e il dato entra direttamente nel campo custom.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><h3>Tabellone sul telefono</h3><p>Apri il tabellone sul telefono nella stessa rete e segui da qualsiasi punto del palazzetto.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-9M10 20V5M16 20v-6M2.5 21h19"/></svg></div><h3>Storico e record</h3><p>Ogni lettura viene salvata, con il record della sessione. Elimina le letture con interferenze così non falsano la classifica.</p></div>
   </div>
 </div></section>
 
@@ -268,7 +272,7 @@
   <div class="showcase">
     <div class="shot">
       <div class="shot-img"><img src="img/shot-display.webp" alt="Quattro layout del display di RadarStudio"></div>
-      <div class="shot-txt"><h3>Sullo schermo grande, dal vivo</h3><p>La velocità grande e chiara — scegli un layout e mandalo a un secondo monitor o al maxischermo.</p></div>
+      <div class="shot-txt"><h3>Sullo schermo grande, dal vivo</h3><p>La velocità grande e chiara, scegli un layout e mandalo a un secondo monitor o al maxischermo.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-obs.webp" alt="Velocità della battuta sovrapposta alla diretta in OBS"></div>
@@ -276,11 +280,11 @@
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-phone.png" alt="Tabellone della velocità su un telefono"></div>
-      <div class="shot-txt"><h3>Su qualsiasi telefono o tablet</h3><p>Apri il tabellone su qualsiasi dispositivo sulla stessa rete — niente da installare, solo un link.</p></div>
+      <div class="shot-txt"><h3>Su qualsiasi telefono o tablet</h3><p>Apri il tabellone su qualsiasi dispositivo sulla stessa rete, niente da installare, solo un link.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-scout.png" alt="Pagina DV/VS Sync che scrive le velocità nello scout"></div>
-      <div class="shot-txt"><h3>Direttamente nel tuo scout</h3><p>Abbina la velocità di ogni battuta per tempo e la scrive nel tuo file DataVolley o VolleyStation — in automatico.</p></div>
+      <div class="shot-txt"><h3>Direttamente nel tuo scout</h3><p>Abbina la velocità di ogni battuta per tempo e la scrive nel tuo file DataVolley o VolleyStation, in automatico.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img">
@@ -292,11 +296,11 @@
           </div>
         </div>
       </div>
-      <div class="shot-txt"><h3>Su ogni schermo — anche via internet</h3><p>Condividi il badge "Ultima battuta" con un link e qualsiasi schermo con una connessione mostra la velocità esatta che il tuo analista sta rilevando con il radar. Tutto il palazzetto — il maxischermo, la diretta, il telefono di chiunque — vede ogni battuta in tempo reale.</p></div>
+      <div class="shot-txt"><h3>Su ogni schermo, anche via internet</h3><p>Condividi il badge "Ultima battuta" con un link e qualsiasi schermo con una connessione mostra la velocità esatta che il tuo analista sta rilevando con il radar. Tutto il palazzetto (il maxischermo, la diretta, il telefono di chiunque) vede ogni battuta in tempo reale.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-burn.webp" alt="Velocità della battuta impressa nel video della partita"></div>
-      <div class="shot-txt"><h3>La velocità della battuta nel tuo video</h3><p>Trasforma le riprese della partita in un video con la velocità di ogni battuta impressa — e se non sei riuscito a registrare il video con le velocità già incorporate, puoi aggiungerle tutte in seguito sul video originale — pronto da pubblicare e condividere.</p></div>
+      <div class="shot-txt"><h3>La velocità della battuta nel tuo video</h3><p>Trasforma le riprese della partita in un video con la velocità di ogni battuta impressa, e se non sei riuscito a registrare il video con le velocità già incorporate, puoi aggiungerle tutte in seguito sul video originale, pronto da pubblicare e condividere.</p></div>
     </div>
   </div>
 </div></section>
@@ -308,7 +312,7 @@
   </div>
   <div class="steps">
     <div class="step"><h3>Collega il radar</h3><p>Collega il Pocket Radar al computer via USB, Bluetooth o rete. RadarStudio lo rileva da solo.</p></div>
-    <div class="step"><h3>Scegli l'uscita</h3><p>Visualizzazione sullo schermo, overlay OBS, tabellone sul telefono o un dato nel tuo software di scouting — o tutto insieme.</p></div>
+    <div class="step"><h3>Scegli l'uscita</h3><p>Visualizzazione sullo schermo, overlay OBS, tabellone sul telefono o un dato nel tuo software di scouting, o tutto insieme.</p></div>
     <div class="step"><h3>Gioca</h3><p>Ogni battuta appare all'istante. La guida integrata (inglese e portoghese) ti spiega ogni dettaglio.</p></div>
   </div>
 </div></section>
@@ -339,7 +343,7 @@
   <line x1="250" y1="130" x2="378" y2="194" style="stroke:var(--accent)" stroke-width="3.5" marker-end="url(#rdA)"/>
   <line x1="410" y1="130" x2="378" y2="194" style="stroke:var(--muted)" stroke-width="1" stroke-dasharray="3 3"/>
   <rect x="22" y="12" width="56" height="36" rx="9" style="fill:var(--panel2);stroke:var(--accent)" stroke-width="2"/>
-  <text x="50" y="37" text-anchor="middle" font-size="20">📡</text>
+  <g transform="translate(36 18) scale(1.17)" fill="none" style="stroke:var(--accent)" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></g>
   <text x="50" y="66" text-anchor="middle" style="fill:var(--muted)" font-size="13">radar</text>
   <circle cx="250" cy="130" r="9" style="fill:var(--panel2);stroke:var(--text)" stroke-width="2"/>
   <text x="250" y="112" text-anchor="middle" style="fill:var(--muted)" font-size="13">battuta</text>
@@ -349,11 +353,11 @@
     <p>Ma sente solo la parte del movimento diretta verso di lui. Se la battuta va <b>dritta verso</b> o <b>dritta via</b> dal radar, legge la velocità reale. Se passa <b>di traverso</b>, legge <b>meno</b> di quella reale, mai di più.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">🎯</div><h3>Dietro il battitore</h3><p>Metti il radar dietro la linea di fondo, allineato con la battuta. Non a lato del campo.</p><div class="rd-app"><b>Con il Bridge:</b> il telefono sta accanto al radar, quindi lo metti esattamente lì, senza pensare ai cavi.</div></div>
-    <div class="feat"><div class="ic">📏</div><h3>Il più lontano possibile, finché legge</h3><p>Più è lontano, più la battuta gli sembra dritta e più il numero è preciso. Allontanalo finché inizia a perdere battute, poi avvicinalo un po'. Prova nel riscaldamento.</p><div class="rd-app"><b>Con il Bridge:</b> il Bluetooth deve solo andare dal radar al telefono, pochi metri. Il Wi-Fi del palazzetto porta la velocità al computer.</div></div>
-    <div class="feat"><div class="ic">🧱</div><h3>Fuori dai piedi, niente davanti</h3><p>Lontano da giocatori e palloni, fermo su un treppiede, senza nessuno che gli passi davanti. Qualsiasi cosa si muova davanti al radar può diventare una lettura.</p><div class="rd-app"><b>Con RadarStudio:</b> ogni lettura viene salvata e premi <b>S</b> sulla battuta. Solo quella va a schermo, video e scout.</div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h14M13 7l5 5-5 5M3 5v14"/></svg></div><h3>Dietro il battitore</h3><p>Metti il radar dietro la linea di fondo, allineato con la battuta. Non a lato del campo.</p><div class="rd-app"><b>Con il Bridge:</b> il telefono sta accanto al radar, quindi lo metti esattamente lì, senza pensare ai cavi.</div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1.5"/><path d="M6 8v3M10 8v4M14 8v3M18 8v4"/></svg></div><h3>Il più lontano possibile, finché legge</h3><p>Più è lontano, più la battuta gli sembra dritta e più il numero è preciso. Allontanalo finché inizia a perdere battute, poi avvicinalo un po'. Prova nel riscaldamento.</p><div class="rd-app"><b>Con il Bridge:</b> il Bluetooth deve solo andare dal radar al telefono, pochi metri. Il Wi-Fi del palazzetto porta la velocità al computer.</div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/></svg></div><h3>Fuori dai piedi, niente davanti</h3><p>Lontano da giocatori e palloni, fermo su un treppiede, senza nessuno che gli passi davanti. Qualsiasi cosa si muova davanti al radar può diventare una lettura.</p><div class="rd-app"><b>Con RadarStudio:</b> ogni lettura viene salvata e premi <b>S</b> sulla battuta. Solo quella va a schermo, video e scout.</div></div>
   </div>
-  <div class="rd-end"><p>Il telefono accanto al radar, il radar dove legge meglio, il computer dove fai lo scout. È l'opzione oro qui sotto.</p><a class="btn btn-primary" href="#bridge">Vedi l'opzione oro ↓</a></div>
+  <div class="rd-end"><p>Il telefono accanto al radar, il radar dove legge meglio, il computer dove fai lo scout. È l'opzione oro qui sotto.</p><a class="btn btn-primary" href="#bridge">Vedi l'opzione oro</a></div>
 </div></section>
 
 <section id="bridge" class="alt"><div class="wrap">
@@ -374,16 +378,16 @@
   @media(max-width:720px){.gold-flow{flex-direction:column}.gold-link i{transform:rotate(90deg)}.gold-pts{grid-template-columns:1fr}.gold-box{padding:18px}}
 </style>
   <div class="sec-head">
-    <span class="gold-badge">🥇 Opzione oro</span>
+    <span class="gold-badge">Opzione oro</span>
     <h2>Radar lontano? Lascia il telefono accanto</h2>
     <p>Metti il radar dove misura meglio la battuta e il PC dove lavori. Un telefono Android li collega, senza cavo e senza un secondo computer.</p>
   </div>
   <div class="gold-box">
-    <div class="gold-flow"><div class="gold-node"><div class="ic">📡</div><b>Radar</b><span>dove misura meglio</span></div><div class="gold-link">Bluetooth<i>→</i></div><div class="gold-node"><div class="ic">📱</div><b>Telefono Android</b><span>accanto al radar</span></div><div class="gold-link">Wi-Fi<i>→</i></div><div class="gold-node"><div class="ic">💻</div><b>Il tuo PC di scout</b><span>con RadarStudio</span></div></div>
+    <div class="gold-flow"><div class="gold-node"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></div><b>Radar</b><span>dove misura meglio</span></div><div class="gold-link">Bluetooth<i>→</i></div><div class="gold-node"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><b>Telefono Android</b><span>accanto al radar</span></div><div class="gold-link">Wi-Fi<i>→</i></div><div class="gold-node"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 20h20"/></svg></div><b>Il tuo PC di scout</b><span>con RadarStudio</span></div></div>
     <div class="gold-pts"><div><b>Senza cavo, senza secondo PC</b><br>Niente USB attraverso il palazzetto né un portatile in più a bordo campo.</div><div><b>La distanza la copre il Wi-Fi</b><br>Il Bluetooth deve solo andare dal radar al telefono. Il resto passa dalla tua rete.</div><div><b>Discreto e affidabile</b><br>Funziona a schermo spento e invia l'ora della lettura, non quella di arrivo.</div></div>
     <p style="text-align:center;font-weight:700;margin:24px 0 0">E tutto funziona allo stesso modo:</p>
-    <ul class="gold-same"><li>⌨️ Marcatura della battuta con il tasto S</li><li>📝 Velocità nel custom code</li><li>🎥 Velocità nel video</li><li>📺 Overlay OBS</li><li>🏟️ Hall sul maxischermo</li><li>🌐 Condivisione via internet (Cloudflare)</li><li>🅰️🅱️ Due radar, un telefono ciascuno</li></ul>
-    <p style="text-align:center;margin:24px 0 10px"><a class="btn btn-primary" href="https://github.com/felipeaplima/RadarStudio/releases/download/bridge-v0.3.2/RadarStudioBridge-0.3.2.apk">⬇ Scarica l'app Bridge (Android, Beta)</a></p>
+    <ul class="gold-same"><li>Marcatura della battuta con il tasto S</li><li>Velocità nel custom code</li><li>Velocità nel video</li><li>Overlay OBS</li><li>Hall sul maxischermo</li><li>Condivisione via internet (Cloudflare)</li><li>Due radar, un telefono ciascuno</li></ul>
+    <p style="text-align:center;margin:24px 0 10px"><a class="btn btn-primary" href="https://github.com/felipeaplima/RadarStudio/releases/download/bridge-v0.3.2/RadarStudioBridge-0.3.2.apk">Scarica l'app Bridge (Android, Beta)</a></p>
     <p style="text-align:center;font-size:13px;opacity:.72;margin:0">Android 7 o successivo · RadarStudio con licenza sul PC · telefono e PC sulla stessa Wi-Fi (non quella ospiti) · consenti l'installazione da questa origine · iPhone in sviluppo</p>
   </div>
 </div></section>
@@ -394,38 +398,38 @@
     <p>Pochi passi, quasi nessun cambiamento nel tuo giorno di partita.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">📡</div><h3>Scouting lontano dal campo</h3>
-      <p><b>🥇 Opzione oro:</b> un telefono Android accanto al radar invia le velocità via Wi-Fi (<a href="#bridge">vedi sopra</a>).<br><br>Più di ~18 m dalla linea di battuta — oltre la portata del Bluetooth. Metti un computer accanto al radar e collegalo via <b>USB o Bluetooth</b>. Può essere la tua macchina — o il tuo <b>PC di cattura</b>, che poi invia le velocità via rete al tuo portatile di scouting, con ogni velocità già inserita nel video.</p></div>
-    <div class="feat"><div class="ic">📱</div><h3>Scouting dalla panchina o vicino al campo</h3>
-      <p><b>a) 🥇 Ponte via telefono (opzione oro):</b> collega il radar a un <b>telefono Android</b> (versione iOS in sviluppo) e invia ogni velocità via <b>Wi-Fi</b> — più stabile del Bluetooth a distanza. Tieni tutti i dati e controlli la registrazione dal tuo computer di scouting.<br><br>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg></div><h3>Scouting lontano dal campo</h3>
+      <p><b>Opzione oro:</b> un telefono Android accanto al radar invia le velocità via Wi-Fi (<a href="#bridge">vedi sopra</a>).<br><br>Più di ~18 m dalla linea di battuta, oltre la portata del Bluetooth. Metti un computer accanto al radar e collegalo via <b>USB o Bluetooth</b>. Può essere la tua macchina, o il tuo <b>PC di cattura</b>, che poi invia le velocità via rete al tuo portatile di scouting, con ogni velocità già inserita nel video.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><h3>Scouting dalla panchina o vicino al campo</h3>
+      <p><b>a) Ponte via telefono (opzione oro):</b> collega il radar a un <b>telefono Android</b> (versione iOS in sviluppo) e invia ogni velocità via <b>Wi-Fi</b>, più stabile del Bluetooth a distanza. Tieni tutti i dati e controlli la registrazione dal tuo computer di scouting.<br><br>
       <b>b) Secondo portatile:</b> collega il radar a un portatile (il tuo di cattura o un terzo) e collegalo al tuo portatile di scouting. Controlli tutto da lì.</p></div>
-    <div class="feat"><div class="ic">🎬</div><h3>Non sei riuscito a sovrapporle in diretta? Nessun problema</h3>
-      <p>Basta sincronizzare il log delle velocità di RadarStudio con il tuo scout — ogni velocità finisce nel <b>custom code</b> della battuta — e inserirle nel video dopo.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></div><h3>Non sei riuscito a sovrapporle in diretta? Nessun problema</h3>
+      <p>Basta sincronizzare il log delle velocità di RadarStudio con il tuo scout, ogni velocità finisce nel <b>custom code</b> della battuta, e inserirle nel video dopo.</p></div>
   </div>
   <p style="text-align:center;font-weight:700;margin:34px 0 14px">In pochi passi hai:</p>
   <ul style="list-style:none;padding:0;max-width:820px;margin:0 auto;display:grid;gap:10px">
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>📈 Tutte le velocità di battuta registrate</b> — con le letture errate (attacchi, interferenze) filtrate.</li>
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>📝 Ogni velocità scritta nel custom code automaticamente</b> — con la possibilità di rivederle una per una.</li>
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>🎥 La velocità inserita nel video della partita</b> — così tutti ce l'hanno senza aprire un file di scout o un report.</li>
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>📣 Facile da condividere</b> — su un maxischermo in allenamento, o, nelle partite, un overlay dedicato che fa vedere a tutto il palazzetto le velocità delle battute, via internet.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>Tutte le velocità di battuta registrate</b><br>Con le letture errate (attacchi, interferenze) filtrate.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>Ogni velocità scritta nel custom code automaticamente</b><br>Con la possibilità di rivederle una per una.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>La velocità inserita nel video della partita</b><br>Così tutti ce l'hanno senza aprire un file di scout o un report.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>Facile da condividere</b><br>Su un maxischermo in allenamento, o, nelle partite, un overlay dedicato che fa vedere a tutto il palazzetto le velocità delle battute, via internet.</li>
   </ul>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
   <div class="sec-head">
     <h2>Cosa arriva</h2>
-    <p>RadarStudio cresce di continuo — le nuove funzioni arrivano nella tua licenza man mano che escono, senza costi extra.</p>
+    <p>RadarStudio cresce di continuo. Le nuove funzioni arrivano nella tua licenza man mano che escono, senza costi extra.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">🍎</div><h3>App per Mac</h3><p>Una versione nativa di RadarStudio per macOS — non più solo Windows.</p></div>
-    <div class="feat"><div class="ic">📲</div><h3>App per iPhone</h3><p>Bridge per Android è già disponibile in beta. La versione per iPhone è in sviluppo.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 20h20"/></svg></div><h3>App per Mac</h3><p>Una versione nativa di RadarStudio per macOS, non più solo Windows.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><h3>App per iPhone</h3><p>Bridge per Android è già disponibile in beta. La versione per iPhone è in sviluppo.</p></div>
   </div>
 </div></section>
 
 <section id="trial"><div class="wrap">
   <div class="sec-head">
     <h2>Prova gratis per 7 giorni</h2>
-    <p>Raccontaci qualcosa sulla tua squadra e ti invieremo per email un codice di attivazione di 7 giorni — nessun pagamento, nessuna carta.</p>
+    <p>Raccontaci qualcosa sulla tua squadra e ti invieremo per email un codice di attivazione di 7 giorni, nessun pagamento, nessuna carta.</p>
   </div>
   <div class="trial-grid">
     <div class="trial-copy">
@@ -470,7 +474,7 @@
     <p class="pay-note">Dopo la conferma del pagamento riceverai il codice di attivazione via email (di solito in poche ore). Domande? <a href="mailto:Felipeaplima@outlook.com">Scrivici</a>.</p>
   </div>
   <details class="postbuy">
-    <summary>✅ Hai già pagato? Ricevi il codice di attivazione</summary>
+    <summary>Hai già pagato? Ricevi il codice di attivazione</summary>
     <form class="trial-form" id="buyForm">
       <label>Il tuo nome<input name="name" required autocomplete="name"></label>
       <label>Club / squadra<input name="club" required></label>
@@ -485,13 +489,13 @@
 <section id="faq"><div class="wrap">
   <div class="sec-head"><h2>Domande frequenti</h2></div>
   <div class="faq">
-    <details><summary>Come funziona l'attivazione?</summary><p>Dopo l'acquisto ricevi un codice via email. Apri RadarStudio, inserisci il codice nella schermata di attivazione ed è fatta — resta legato a quel computer.</p></details>
+    <details><summary>Come funziona l'attivazione?</summary><p>Dopo l'acquisto ricevi un codice via email. Apri RadarStudio, inserisci il codice nella schermata di attivazione ed è fatta, resta legato a quel computer.</p></details>
     <details><summary>Funziona offline?</summary><p>Sì. Una volta attivato, l'app funziona senza internet per diversi giorni; riconvalida la licenza automaticamente quando torni online.</p></details>
     <details><summary>Di che attrezzatura ho bisogno?</summary><p>Un computer Windows e un Pocket Radar Smart Coach. Puoi collegarlo via cavo USB, Bluetooth o rete.</p></details>
-    <details><summary>Su quanti computer posso usarlo?</summary><p>Ogni licenza funziona su un massimo di 2 computer — comodo quando usi un PC al radar e un altro per lo scouting. Ti servono più macchine? Aggiungi un'altra licenza.</p></details>
+    <details><summary>Su quanti computer posso usarlo?</summary><p>Ogni licenza funziona su un massimo di 2 computer, comodo quando usi un PC al radar e un altro per lo scouting. Ti servono più macchine? Aggiungi un'altra licenza.</p></details>
     <details><summary>E il rinnovo?</summary><p>La licenza dura 1 anno. Verso la scadenza ti ricorderemo di rinnovare per tenere l'app attiva.</p></details>
-    <details><summary>Ho cambiato computer, e adesso?</summary><p>Nessun problema — scrivici e sblocchiamo l'attivazione sulla nuova macchina.</p></details>
-    <details><summary>Windows l'ha segnalato come minaccia — è sicuro?</summary><p>Sì. È un falso positivo di un'euristica di machine-learning dell'antivirus — comune per app piccole, non firmate, che leggono un tasto e avviano un server web locale. RadarStudio non fa nulla di dannoso. Se segnalato, consentilo o ripristinalo in Sicurezza di Windows → Protezione da virus e minacce → Cronologia protezione.</p></details>
+    <details><summary>Ho cambiato computer, e adesso?</summary><p>Nessun problema, scrivici e sblocchiamo l'attivazione sulla nuova macchina.</p></details>
+    <details><summary>Windows l'ha segnalato come minaccia. È sicuro?</summary><p>Sì. È un falso positivo di un'euristica di machine-learning dell'antivirus, comune per app piccole, non firmate, che leggono un tasto e avviano un server web locale. RadarStudio non fa nulla di dannoso. Se segnalato, consentilo o ripristinalo in Sicurezza di Windows → Protezione da virus e minacce → Cronologia protezione.</p></details>
   </div>
 </div></section>
 
@@ -506,15 +510,16 @@
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
 
+var MOON='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',SUN='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
 function toggleTheme(){
   var dark=document.documentElement.getAttribute('data-theme')==='dark';
   if(dark) document.documentElement.removeAttribute('data-theme');
   else document.documentElement.setAttribute('data-theme','dark');
   try{localStorage.setItem('rs-theme', dark?'light':'dark');}catch(e){}
-  var b=document.getElementById('themeBtn'); if(b) b.textContent=dark?'🌙':'☀️';
+  var b=document.getElementById('themeBtn'); if(b) b.innerHTML=dark?MOON:SUN;
 }
 (function(){var d=document.documentElement.getAttribute('data-theme')==='dark';
-  var b=document.getElementById('themeBtn'); if(b) b.textContent=d?'☀️':'🌙';})();
+  var b=document.getElementById('themeBtn'); if(b) b.innerHTML=d?SUN:MOON;})();
 
 const LEAD_URL = "https://script.google.com/macros/s/AKfycbyA3xyihMXq6YxBr_FvYYmRnQhGn0FOfhtNi_G8Jolw5G8sjzZVjiKIWZeHUPv35vbEow/exec";
 const tf=document.getElementById('trialForm');

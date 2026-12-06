@@ -92,6 +92,10 @@
   @media(max-width:520px){.grid{grid-template-columns:1fr}}
   .feat{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:24px}
   .feat .ic{width:42px;height:42px;border-radius:11px;background:rgba(24,148,168,.14);display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:22px}
+  .ico{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+  .feat .ic{color:var(--accent)}
+  .gold-node .ic .ico{width:32px;height:32px;margin:0 auto;color:var(--accent)}
+  .themebtn .ico{width:17px;height:17px}
   .feat h3{font-size:17px;margin-bottom:7px}
   .feat p{color:var(--muted);font-size:14.5px}
 
@@ -217,7 +221,7 @@
         </svg>
       </a>
     </span>
-    <button class="themebtn" id="themeBtn" onclick="toggleTheme()" aria-label="Claro / escuro" title="Claro / escuro">🌙</button>
+    <button class="themebtn" id="themeBtn" onclick="toggleTheme()" aria-label="Claro / escuro" title="Claro / escuro"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <a href="#buy" class="btn btn-primary">Comprar</a>
   </div>
 </div></nav>
@@ -226,7 +230,7 @@
   <div>
     <span class="eyebrow">Para vôlei • Pocket Radar Smart Coach</span>
     <h1>A velocidade do saque <em>na tela, na transmissão e no seu programa de scouting.</em></h1>
-    <p class="lead">O RadarStudio lê o seu Pocket Radar em tempo real e transforma cada leitura em um placar na tela, um overlay no OBS e um registro da velocidade direto no custom — sem digitar nada.</p>
+    <p class="lead">O RadarStudio lê o seu Pocket Radar em tempo real e transforma cada leitura em um placar na tela, um overlay no OBS e um registro da velocidade direto no custom, sem digitar nada.</p>
     <div class="hero-cta">
       <a href="#trial" class="btn btn-primary">Testar grátis 7 dias</a>
       <a href="#buy" class="btn btn-ghost">Ver preço</a>
@@ -248,15 +252,15 @@
 <section id="features"><div class="wrap">
   <div class="sec-head">
     <h2>Cada velocidade registrada, na sua tela</h2>
-    <p>Uma ferramenta, várias saídas — da quadra ao streaming.</p>
+    <p>Uma ferramenta, várias saídas, da quadra ao streaming.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">📡</div><h3>Leitura em tempo real</h3><p>Conecta ao Pocket Radar Smart Coach por USB, Bluetooth ou rede e mostra a velocidade no instante em que ela acontece.</p></div>
-    <div class="feat"><div class="ic">🖥️</div><h3>Vários layouts de exibição</h3><p>Velocímetro, placar, pop-up ou últimas velocidades empilhadas. Escolha o visual e jogue numa segunda tela ou telão.</p></div>
-    <div class="feat"><div class="ic">🎥</div><h3>Overlay para OBS</h3><p>Camada transparente pronta pra transmissão, com a opção de mostrar só a velocidade dos saques.</p></div>
-    <div class="feat"><div class="ic">🏐</div><h3>Integração com o programa de scouting</h3><p>Aperte S e o saque é marcado com a velocidade — inclusive de outro computador na mesma rede. Depois, é só sincronizar com o scout e já entra no custom.</p></div>
-    <div class="feat"><div class="ic">📱</div><h3>Placar no celular</h3><p>Abra o placar no telefone na mesma rede e acompanhe de qualquer lugar do ginásio.</p></div>
-    <div class="feat"><div class="ic">📈</div><h3>Histórico e recordes</h3><p>Todas as leituras ficam salvas, com recorde da sessão. Apague leituras com interferência pra não sujar o ranking.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></div><h3>Leitura em tempo real</h3><p>Conecta ao Pocket Radar Smart Coach por USB, Bluetooth ou rede e mostra a velocidade no instante em que ela acontece.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Vários layouts de exibição</h3><p>Velocímetro, placar, pop-up ou últimas velocidades empilhadas. Escolha o visual e jogue numa segunda tela ou telão.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h3>Overlay para OBS</h3><p>Camada transparente pronta pra transmissão, com a opção de mostrar só a velocidade dos saques.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9.5 4v3h5V4M9.5 14l2 2 3.5-4"/></svg></div><h3>Integração com o programa de scouting</h3><p>Aperte S e o saque é marcado com a velocidade, inclusive de outro computador na mesma rede. Depois, é só sincronizar com o scout e já entra no custom.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><h3>Placar no celular</h3><p>Abra o placar no telefone na mesma rede e acompanhe de qualquer lugar do ginásio.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-9M10 20V5M16 20v-6M2.5 21h19"/></svg></div><h3>Histórico e recordes</h3><p>Todas as leituras ficam salvas, com recorde da sessão. Apague leituras com interferência pra não sujar o ranking.</p></div>
   </div>
 </div></section>
 
@@ -268,7 +272,7 @@
   <div class="showcase">
     <div class="shot">
       <div class="shot-img"><img src="img/shot-display.webp" alt="Quatro layouts do mostrador do RadarStudio"></div>
-      <div class="shot-txt"><h3>Na tela grande, ao vivo</h3><p>A velocidade grande e clara — escolha um layout e jogue numa segunda tela ou no telão do ginásio.</p></div>
+      <div class="shot-txt"><h3>Na tela grande, ao vivo</h3><p>A velocidade grande e clara, escolha um layout e jogue numa segunda tela ou no telão do ginásio.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-obs.webp" alt="Velocidade do saque sobreposta na transmissão no OBS"></div>
@@ -276,11 +280,11 @@
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-phone.png" alt="Placar de velocidade no celular"></div>
-      <div class="shot-txt"><h3>Em qualquer celular ou tablet</h3><p>Abra o placar em qualquer aparelho da mesma rede — sem instalar, é só um link.</p></div>
+      <div class="shot-txt"><h3>Em qualquer celular ou tablet</h3><p>Abra o placar em qualquer aparelho da mesma rede, sem instalar, é só um link.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-scout.png" alt="Página DV/VS Sync gravando as velocidades no scout"></div>
-      <div class="shot-txt"><h3>Direto no seu scout</h3><p>Casa a velocidade de cada saque por tempo e grava no seu arquivo do DataVolley ou VolleyStation — automaticamente.</p></div>
+      <div class="shot-txt"><h3>Direto no seu scout</h3><p>Casa a velocidade de cada saque por tempo e grava no seu arquivo do DataVolley ou VolleyStation, automaticamente.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img">
@@ -292,11 +296,11 @@
           </div>
         </div>
       </div>
-      <div class="shot-txt"><h3>Em qualquer tela — até pela internet</h3><p>Compartilhe o badge de "Último saque" por um link e qualquer tela com internet mostra a velocidade exata que o analista está captando com o radar. O ginásio inteiro — o telão, a transmissão, o celular de qualquer pessoa — vê cada saque em tempo real.</p></div>
+      <div class="shot-txt"><h3>Em qualquer tela, até pela internet</h3><p>Compartilhe o badge de "Último saque" por um link e qualquer tela com internet mostra a velocidade exata que o analista está captando com o radar. O ginásio inteiro (o telão, a transmissão, o celular de qualquer pessoa) vê cada saque em tempo real.</p></div>
     </div>
     <div class="shot">
       <div class="shot-img"><img src="img/shot-burn.webp" alt="Velocidade do saque gravada no vídeo da partida"></div>
-      <div class="shot-txt"><h3>Velocidade do saque no seu vídeo</h3><p>Transforme a gravação do jogo num vídeo com a velocidade de cada saque impressa — e se você não conseguiu gravar o vídeo já com as velocidades embutidas, dá pra adicionar todas depois no vídeo original — pronto pra postar e compartilhar.</p></div>
+      <div class="shot-txt"><h3>Velocidade do saque no seu vídeo</h3><p>Transforme a gravação do jogo num vídeo com a velocidade de cada saque impressa, e se você não conseguiu gravar o vídeo já com as velocidades embutidas, dá pra adicionar todas depois no vídeo original, pronto pra postar e compartilhar.</p></div>
     </div>
   </div>
 </div></section>
@@ -308,7 +312,7 @@
   </div>
   <div class="steps">
     <div class="step"><h3>Conecte o radar</h3><p>Ligue o Pocket Radar ao computador por USB, Bluetooth ou rede. O RadarStudio reconhece sozinho.</p></div>
-    <div class="step"><h3>Escolha a saída</h3><p>Exibição na tela, overlay no OBS, placar no celular ou registro no seu programa de scouting — ou tudo ao mesmo tempo.</p></div>
+    <div class="step"><h3>Escolha a saída</h3><p>Exibição na tela, overlay no OBS, placar no celular ou registro no seu programa de scouting, ou tudo ao mesmo tempo.</p></div>
     <div class="step"><h3>Play</h3><p>Cada saque aparece na hora. O guia embutido (PT e EN) ensina cada detalhe.</p></div>
   </div>
 </div></section>
@@ -339,7 +343,7 @@
   <line x1="250" y1="130" x2="378" y2="194" style="stroke:var(--accent)" stroke-width="3.5" marker-end="url(#rdA)"/>
   <line x1="410" y1="130" x2="378" y2="194" style="stroke:var(--muted)" stroke-width="1" stroke-dasharray="3 3"/>
   <rect x="22" y="12" width="56" height="36" rx="9" style="fill:var(--panel2);stroke:var(--accent)" stroke-width="2"/>
-  <text x="50" y="37" text-anchor="middle" font-size="20">📡</text>
+  <g transform="translate(36 18) scale(1.17)" fill="none" style="stroke:var(--accent)" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></g>
   <text x="50" y="66" text-anchor="middle" style="fill:var(--muted)" font-size="13">radar</text>
   <circle cx="250" cy="130" r="9" style="fill:var(--panel2);stroke:var(--text)" stroke-width="2"/>
   <text x="250" y="112" text-anchor="middle" style="fill:var(--muted)" font-size="13">saque</text>
@@ -349,11 +353,11 @@
     <p>Mas ele só sente a parte do movimento que aponta para ele. Se o saque vai <b>de frente</b> ou <b>de costas</b> para o radar, ele lê a velocidade real. Se passa <b>de lado</b>, lê <b>menos</b> do que a real, nunca mais.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">🎯</div><h3>Atrás do sacador</h3><p>Ponha o radar atrás da linha de fundo, alinhado com o saque. Não na lateral da quadra.</p><div class="rd-app"><b>Com o Bridge:</b> o celular fica junto do radar, então você o coloca exatamente ali, sem se preocupar com cabo.</div></div>
-    <div class="feat"><div class="ic">📏</div><h3>O mais longe que ele ainda leia</h3><p>Quanto mais longe, mais reto o saque parece para o radar e mais certo fica o número. Afaste até ele começar a perder saques, depois volte um pouco. Teste no aquecimento.</p><div class="rd-app"><b>Com o Bridge:</b> o Bluetooth só precisa ir do radar ao celular, poucos metros. O Wi-Fi do ginásio leva a velocidade até o computador.</div></div>
-    <div class="feat"><div class="ic">🧱</div><h3>Fora do caminho, nada na frente</h3><p>Longe de jogadores e bolas, firme em um tripé, sem ninguém cruzando na frente. Qualquer coisa que se mova na frente do radar pode virar uma leitura.</p><div class="rd-app"><b>Com o RadarStudio:</b> toda leitura fica salva e você aperta <b>S</b> no saque. Só esse vai para a tela, o vídeo e o scout.</div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h14M13 7l5 5-5 5M3 5v14"/></svg></div><h3>Atrás do sacador</h3><p>Ponha o radar atrás da linha de fundo, alinhado com o saque. Não na lateral da quadra.</p><div class="rd-app"><b>Com o Bridge:</b> o celular fica junto do radar, então você o coloca exatamente ali, sem se preocupar com cabo.</div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1.5"/><path d="M6 8v3M10 8v4M14 8v3M18 8v4"/></svg></div><h3>O mais longe que ele ainda leia</h3><p>Quanto mais longe, mais reto o saque parece para o radar e mais certo fica o número. Afaste até ele começar a perder saques, depois volte um pouco. Teste no aquecimento.</p><div class="rd-app"><b>Com o Bridge:</b> o Bluetooth só precisa ir do radar ao celular, poucos metros. O Wi-Fi do ginásio leva a velocidade até o computador.</div></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/></svg></div><h3>Fora do caminho, nada na frente</h3><p>Longe de jogadores e bolas, firme em um tripé, sem ninguém cruzando na frente. Qualquer coisa que se mova na frente do radar pode virar uma leitura.</p><div class="rd-app"><b>Com o RadarStudio:</b> toda leitura fica salva e você aperta <b>S</b> no saque. Só esse vai para a tela, o vídeo e o scout.</div></div>
   </div>
-  <div class="rd-end"><p>O celular junto do radar, o radar onde ele lê melhor, o computador onde você faz o scout. Essa é a opção ouro logo abaixo.</p><a class="btn btn-primary" href="#bridge">Ver a opção ouro ↓</a></div>
+  <div class="rd-end"><p>O celular junto do radar, o radar onde ele lê melhor, o computador onde você faz o scout. Essa é a opção ouro logo abaixo.</p><a class="btn btn-primary" href="#bridge">Ver a opção ouro</a></div>
 </div></section>
 
 <section id="bridge" class="alt"><div class="wrap">
@@ -374,16 +378,16 @@
   @media(max-width:720px){.gold-flow{flex-direction:column}.gold-link i{transform:rotate(90deg)}.gold-pts{grid-template-columns:1fr}.gold-box{padding:18px}}
 </style>
   <div class="sec-head">
-    <span class="gold-badge">🥇 Opção ouro</span>
+    <span class="gold-badge">Opção ouro</span>
     <h2>Radar longe? Deixe o celular junto dele</h2>
     <p>Coloque o radar onde o saque é melhor de medir e o PC onde você trabalha. Um celular Android liga um ao outro, sem cabo e sem segundo computador.</p>
   </div>
   <div class="gold-box">
-    <div class="gold-flow"><div class="gold-node"><div class="ic">📡</div><b>Radar</b><span>onde mede melhor</span></div><div class="gold-link">Bluetooth<i>→</i></div><div class="gold-node"><div class="ic">📱</div><b>Celular Android</b><span>ao lado do radar</span></div><div class="gold-link">Wi-Fi<i>→</i></div><div class="gold-node"><div class="ic">💻</div><b>Seu PC de scout</b><span>com o RadarStudio</span></div></div>
+    <div class="gold-flow"><div class="gold-node"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></div><b>Radar</b><span>onde mede melhor</span></div><div class="gold-link">Bluetooth<i>→</i></div><div class="gold-node"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><b>Celular Android</b><span>ao lado do radar</span></div><div class="gold-link">Wi-Fi<i>→</i></div><div class="gold-node"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 20h20"/></svg></div><b>Seu PC de scout</b><span>com o RadarStudio</span></div></div>
     <div class="gold-pts"><div><b>Sem cabo, sem segundo PC</b><br>Nada de USB atravessando o ginásio nem notebook extra na quadra.</div><div><b>Quem cobre a distância é o Wi-Fi</b><br>O Bluetooth só precisa ir do radar ao celular. O resto vai pela sua rede.</div><div><b>Discreto e confiável</b><br>Funciona com a tela apagada e manda a hora da leitura, não a da chegada.</div></div>
     <p style="text-align:center;font-weight:700;margin:24px 0 0">E tudo funciona igual:</p>
-    <ul class="gold-same"><li>⌨️ Marcação do saque com a tecla S</li><li>📝 Velocidade no custom code</li><li>🎥 Velocidade no vídeo</li><li>📺 Overlay no OBS</li><li>🏟️ Hall no telão</li><li>🌐 Compartilhar na internet (Cloudflare)</li><li>🅰️🅱️ Dois radares, um celular em cada</li></ul>
-    <p style="text-align:center;margin:24px 0 10px"><a class="btn btn-primary" href="https://github.com/felipeaplima/RadarStudio/releases/download/bridge-v0.3.2/RadarStudioBridge-0.3.2.apk">⬇ Baixar o app Bridge (Android, Beta)</a></p>
+    <ul class="gold-same"><li>Marcação do saque com a tecla S</li><li>Velocidade no custom code</li><li>Velocidade no vídeo</li><li>Overlay no OBS</li><li>Hall no telão</li><li>Compartilhar na internet (Cloudflare)</li><li>Dois radares, um celular em cada</li></ul>
+    <p style="text-align:center;margin:24px 0 10px"><a class="btn btn-primary" href="https://github.com/felipeaplima/RadarStudio/releases/download/bridge-v0.3.2/RadarStudioBridge-0.3.2.apk">Baixar o app Bridge (Android, Beta)</a></p>
     <p style="text-align:center;font-size:13px;opacity:.72;margin:0">Android 7 ou superior · RadarStudio licenciado no PC · celular e PC na mesma Wi-Fi (não a de convidados) · permita instalar desta fonte · iPhone em desenvolvimento</p>
   </div>
 </div></section>
@@ -394,38 +398,38 @@
     <p>Poucos passos, quase nenhuma mudança no seu dia de jogo.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">📡</div><h3>Digitação longe da quadra</h3>
-      <p><b>🥇 Opção ouro:</b> um celular Android junto do radar manda as velocidades pela Wi-Fi (<a href="#bridge">veja acima</a>).<br><br>Mais de ~18 m da linha de saque — além do alcance do Bluetooth. Coloque um computador ao lado do radar e conecte por <b>USB ou Bluetooth</b>. Pode ser a sua própria máquina — ou o seu <b>PC de captura</b>, que então manda as velocidades pela rede para o seu notebook de scout, com cada velocidade já embutida no vídeo.</p></div>
-    <div class="feat"><div class="ic">📱</div><h3>Digitação do banco ou perto do fundo da quadra</h3>
-      <p><b>a) 🥇 Ponte pelo celular (opção ouro):</b> conecte o radar a um <b>celular Android</b> (versão iOS em desenvolvimento) e ele manda cada velocidade pela <b>Wi-Fi</b> — mais estável que o Bluetooth à distância. Você fica com todos os dados e controla a gravação no seu computador de scout.<br><br>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg></div><h3>Digitação longe da quadra</h3>
+      <p><b>Opção ouro:</b> um celular Android junto do radar manda as velocidades pela Wi-Fi (<a href="#bridge">veja acima</a>).<br><br>Mais de ~18 m da linha de saque, além do alcance do Bluetooth. Coloque um computador ao lado do radar e conecte por <b>USB ou Bluetooth</b>. Pode ser a sua própria máquina, ou o seu <b>PC de captura</b>, que então manda as velocidades pela rede para o seu notebook de scout, com cada velocidade já embutida no vídeo.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><h3>Digitação do banco ou perto do fundo da quadra</h3>
+      <p><b>a) Ponte pelo celular (opção ouro):</b> conecte o radar a um <b>celular Android</b> (versão iOS em desenvolvimento) e ele manda cada velocidade pela <b>Wi-Fi</b>, mais estável que o Bluetooth à distância. Você fica com todos os dados e controla a gravação no seu computador de scout.<br><br>
       <b>b) Segundo notebook:</b> conecte o radar a um notebook (o seu de captura ou um terceiro) e conecte-o ao seu notebook de scout. Você controla tudo de lá.</p></div>
-    <div class="feat"><div class="ic">🎬</div><h3>Gravou mas não deu para sobrepor no vídeo ao vivo? Sem problema</h3>
-      <p>É só sincronizar o log de velocidades do RadarStudio com o seu scout — cada velocidade cai no <b>custom code</b> do saque — e inserir no vídeo depois.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></div><h3>Gravou mas não deu para sobrepor no vídeo ao vivo? Sem problema</h3>
+      <p>É só sincronizar o log de velocidades do RadarStudio com o seu scout, cada velocidade cai no <b>custom code</b> do saque, e inserir no vídeo depois.</p></div>
   </div>
   <p style="text-align:center;font-weight:700;margin:34px 0 14px">Em poucos passos você tem:</p>
   <ul style="list-style:none;padding:0;max-width:820px;margin:0 auto;display:grid;gap:10px">
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>📈 Todas as velocidades de saque registradas</b> — com as leituras erradas (ataques, interferências) filtradas.</li>
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>📝 Cada velocidade gravada no custom code automaticamente</b> — com a chance de revisar uma a uma.</li>
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>🎥 A velocidade inserida no vídeo da partida</b> — para todo mundo ter acesso sem abrir arquivo de scout ou relatório.</li>
-    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>📣 Fácil de compartilhar</b> — num telão no treino, ou, nos jogos, um overlay especial que deixa todo o ginásio ver as velocidades dos saques, via internet.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>Todas as velocidades de saque registradas</b><br>Com as leituras erradas (ataques, interferências) filtradas.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>Cada velocidade gravada no custom code automaticamente</b><br>Com a chance de revisar uma a uma.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>A velocidade inserida no vídeo da partida</b><br>Para todo mundo ter acesso sem abrir arquivo de scout ou relatório.</li>
+    <li style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px"><b>Fácil de compartilhar</b><br>Num telão no treino, ou, nos jogos, um overlay especial que deixa todo o ginásio ver as velocidades dos saques, via internet.</li>
   </ul>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
   <div class="sec-head">
     <h2>O que vem por aí</h2>
-    <p>O RadarStudio não para de crescer — novas funções chegam na sua licença conforme saem, sem custo extra.</p>
+    <p>O RadarStudio não para de crescer. Novas funções chegam na sua licença conforme saem, sem custo extra.</p>
   </div>
   <div class="grid">
-    <div class="feat"><div class="ic">🍎</div><h3>App para Mac</h3><p>Uma versão nativa do RadarStudio para macOS — não mais só Windows.</p></div>
-    <div class="feat"><div class="ic">📲</div><h3>App para iPhone</h3><p>O Bridge para Android já está disponível em beta. A versão para iPhone está em desenvolvimento.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 20h20"/></svg></div><h3>App para Mac</h3><p>Uma versão nativa do RadarStudio para macOS, não mais só Windows.</p></div>
+    <div class="feat"><div class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div><h3>App para iPhone</h3><p>O Bridge para Android já está disponível em beta. A versão para iPhone está em desenvolvimento.</p></div>
   </div>
 </div></section>
 
 <section id="trial"><div class="wrap">
   <div class="sec-head">
     <h2>Teste grátis por 7 dias</h2>
-    <p>Conte um pouco sobre a sua equipe e a gente te manda um código de ativação de 7 dias — sem pagamento, sem cartão.</p>
+    <p>Conte um pouco sobre a sua equipe e a gente te manda um código de ativação de 7 dias, sem pagamento, sem cartão.</p>
   </div>
   <div class="trial-grid">
     <div class="trial-copy">
@@ -475,7 +479,7 @@
     <p class="pay-note">Após a confirmação do pagamento, você recebe o código de ativação por e-mail (normalmente em poucas horas). Dúvidas? <a href="mailto:Felipeaplima@outlook.com">Fale com a gente</a>.</p>
   </div>
   <details class="postbuy">
-    <summary>✅ Já pagou? Receba seu código de ativação</summary>
+    <summary>Já pagou? Receba seu código de ativação</summary>
     <form class="trial-form" id="buyForm">
       <label>Seu nome<input name="name" required autocomplete="name"></label>
       <label>Clube / equipe<input name="club" required></label>
@@ -490,13 +494,13 @@
 <section id="faq"><div class="wrap">
   <div class="sec-head"><h2>Dúvidas frequentes</h2></div>
   <div class="faq">
-    <details><summary>Como funciona a ativação?</summary><p>Depois de comprar, você recebe um código por e-mail. Abra o RadarStudio, digite o código na tela de ativação e pronto — ele fica amarrado àquele computador.</p></details>
+    <details><summary>Como funciona a ativação?</summary><p>Depois de comprar, você recebe um código por e-mail. Abra o RadarStudio, digite o código na tela de ativação e pronto, ele fica amarrado àquele computador.</p></details>
     <details><summary>Funciona offline?</summary><p>Sim. Depois de ativado, o app funciona sem internet por vários dias; ele revalida a licença sozinho quando você voltar a ficar online.</p></details>
     <details><summary>Preciso de que equipamento?</summary><p>Um computador com Windows e um Pocket Radar Smart Coach. A conexão pode ser por cabo USB, Bluetooth ou rede.</p></details>
-    <details><summary>Em quantos computadores posso usar?</summary><p>Cada licença funciona em até 2 computadores — útil quando você usa um PC no radar e outro no scouting. Precisa de mais máquinas? É só adicionar outra licença.</p></details>
+    <details><summary>Em quantos computadores posso usar?</summary><p>Cada licença funciona em até 2 computadores, útil quando você usa um PC no radar e outro no scouting. Precisa de mais máquinas? É só adicionar outra licença.</p></details>
     <details><summary>E a renovação?</summary><p>A licença vale por 1 ano. Perto do vencimento a gente te avisa para renovar e manter o app funcionando.</p></details>
-    <details><summary>Troquei de computador, e agora?</summary><p>Sem problema — é só falar com a gente que liberamos a ativação na máquina nova.</p></details>
-    <details><summary>O Windows acusou como ameaça — é seguro?</summary><p>Sim. É um falso-positivo de heurística de machine-learning do antivírus — comum em apps pequenos, sem assinatura, que leem uma tecla e rodam um servidor web local. O RadarStudio não faz nada malicioso. Se acusar, permita ou restaure em Segurança do Windows → Proteção contra vírus e ameaças → Histórico de proteção.</p></details>
+    <details><summary>Troquei de computador, e agora?</summary><p>Sem problema, é só falar com a gente que liberamos a ativação na máquina nova.</p></details>
+    <details><summary>O Windows acusou como ameaça. É seguro?</summary><p>Sim. É um falso-positivo de heurística de machine-learning do antivírus, comum em apps pequenos, sem assinatura, que leem uma tecla e rodam um servidor web local. O RadarStudio não faz nada malicioso. Se acusar, permita ou restaure em Segurança do Windows → Proteção contra vírus e ameaças → Histórico de proteção.</p></details>
   </div>
 </div></section>
 
@@ -511,15 +515,16 @@
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
 
+var MOON='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',SUN='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
 function toggleTheme(){
   var dark=document.documentElement.getAttribute('data-theme')==='dark';
   if(dark) document.documentElement.removeAttribute('data-theme');
   else document.documentElement.setAttribute('data-theme','dark');
   try{localStorage.setItem('rs-theme', dark?'light':'dark');}catch(e){}
-  var b=document.getElementById('themeBtn'); if(b) b.textContent=dark?'🌙':'☀️';
+  var b=document.getElementById('themeBtn'); if(b) b.innerHTML=dark?MOON:SUN;
 }
 (function(){var d=document.documentElement.getAttribute('data-theme')==='dark';
-  var b=document.getElementById('themeBtn'); if(b) b.textContent=d?'☀️':'🌙';})();
+  var b=document.getElementById('themeBtn'); if(b) b.innerHTML=d?SUN:MOON;})();
 
 /* Formulário de avaliação grátis -> Google Apps Script (mesmo web app da licença).
    Cole a URL /exec do seu Apps Script abaixo. */
