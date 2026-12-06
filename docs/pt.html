@@ -313,6 +313,49 @@
   </div>
 </div></section>
 
+<section id="radar"><div class="wrap">
+<style>
+  .rd-card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:24px}
+  .rd-card h3{font-size:17px;margin-bottom:8px}
+  .rd-card p{color:var(--muted);font-size:14.5px;margin-bottom:10px}
+  .rd-main{max-width:760px;margin:0 auto 18px}
+  .rd-card svg{width:100%;height:auto;display:block;margin:8px 0 6px}
+  .rd-app{margin-top:12px;padding:10px 13px;border-left:3px solid var(--accent);background:rgba(24,148,168,.08);border-radius:0 10px 10px 0;font-size:14px;color:var(--text)}
+  .rd-app b{color:var(--accent)}
+  .rd-end{text-align:center;max-width:720px;margin:30px auto 0}
+  .rd-end p{font-size:15.5px;margin-bottom:16px}
+</style>
+  <div class="sec-head">
+    <h2>Onde colocar o radar</h2>
+    <p>O radar mede melhor quando a bola vem direto para ele, ou vai direto para longe dele. Esse é todo o segredo.</p>
+  </div>
+  <div class="rd-card rd-main">
+    <h3>Como funciona, em um minuto</h3>
+    <p>Pense na sirene de uma ambulância: o som muda quando ela se aproxima e quando se afasta. O radar faz o mesmo com ondas de rádio e transforma essa mudança em km/h.</p>
+    <svg viewBox="0 0 480 230" role="img" aria-label="Vista de cima: a bola voa em linha reta; o radar, de lado, lê só parte da velocidade." xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="rdA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+  <line x1="50" y1="30" x2="400" y2="205" style="stroke:var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="250" y1="130" x2="420" y2="130" style="stroke:var(--text)" stroke-width="3.5" marker-end="url(#rdA)"/>
+  <line x1="250" y1="130" x2="378" y2="194" style="stroke:var(--accent)" stroke-width="3.5" marker-end="url(#rdA)"/>
+  <line x1="410" y1="130" x2="378" y2="194" style="stroke:var(--muted)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="22" y="12" width="56" height="36" rx="9" style="fill:var(--panel2);stroke:var(--accent)" stroke-width="2"/>
+  <text x="50" y="37" text-anchor="middle" font-size="20">📡</text>
+  <text x="50" y="66" text-anchor="middle" style="fill:var(--muted)" font-size="13">radar</text>
+  <circle cx="250" cy="130" r="9" style="fill:var(--panel2);stroke:var(--text)" stroke-width="2"/>
+  <text x="250" y="112" text-anchor="middle" style="fill:var(--muted)" font-size="13">saque</text>
+  <text x="352" y="118" style="fill:var(--text)" font-size="13" font-weight="700">velocidade real</text>
+  <text x="318" y="216" style="fill:var(--accent)" font-size="13" font-weight="700">o que o radar lê</text>
+</svg>
+    <p>Mas ele só sente a parte do movimento que aponta para ele. Se o saque vai <b>de frente</b> ou <b>de costas</b> para o radar, ele lê a velocidade real. Se passa <b>de lado</b>, lê <b>menos</b> do que a real, nunca mais.</p>
+  </div>
+  <div class="grid">
+    <div class="feat"><div class="ic">🎯</div><h3>Atrás do sacador</h3><p>Ponha o radar atrás da linha de fundo, alinhado com o saque. Não na lateral da quadra.</p><div class="rd-app"><b>Com o Bridge:</b> o celular fica junto do radar, então você o coloca exatamente ali, sem se preocupar com cabo.</div></div>
+    <div class="feat"><div class="ic">📏</div><h3>O mais longe que ele ainda leia</h3><p>Quanto mais longe, mais reto o saque parece para o radar e mais certo fica o número. Afaste até ele começar a perder saques, depois volte um pouco. Teste no aquecimento.</p><div class="rd-app"><b>Com o Bridge:</b> o Bluetooth só precisa ir do radar ao celular, poucos metros. O Wi-Fi do ginásio leva a velocidade até o computador.</div></div>
+    <div class="feat"><div class="ic">🧱</div><h3>Fora do caminho, nada na frente</h3><p>Longe de jogadores e bolas, firme em um tripé, sem ninguém cruzando na frente. Qualquer coisa que se mova na frente do radar pode virar uma leitura.</p><div class="rd-app"><b>Com o RadarStudio:</b> toda leitura fica salva e você aperta <b>S</b> no saque. Só esse vai para a tela, o vídeo e o scout.</div></div>
+  </div>
+  <div class="rd-end"><p>O celular junto do radar, o radar onde ele lê melhor, o computador onde você faz o scout. Essa é a opção ouro logo abaixo.</p><a class="btn btn-primary" href="#bridge">Ver a opção ouro ↓</a></div>
+</div></section>
+
 <section id="bridge" class="alt"><div class="wrap">
 <style>
   .gold-badge{display:inline-block;background:#d9a514;color:#231a00;font-weight:800;font-size:13px;padding:4px 14px;border-radius:999px;margin-bottom:12px}

@@ -313,6 +313,49 @@
   </div>
 </div></section>
 
+<section id="radar"><div class="wrap">
+<style>
+  .rd-card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:24px}
+  .rd-card h3{font-size:17px;margin-bottom:8px}
+  .rd-card p{color:var(--muted);font-size:14.5px;margin-bottom:10px}
+  .rd-main{max-width:760px;margin:0 auto 18px}
+  .rd-card svg{width:100%;height:auto;display:block;margin:8px 0 6px}
+  .rd-app{margin-top:12px;padding:10px 13px;border-left:3px solid var(--accent);background:rgba(24,148,168,.08);border-radius:0 10px 10px 0;font-size:14px;color:var(--text)}
+  .rd-app b{color:var(--accent)}
+  .rd-end{text-align:center;max-width:720px;margin:30px auto 0}
+  .rd-end p{font-size:15.5px;margin-bottom:16px}
+</style>
+  <div class="sec-head">
+    <h2>Where to put the radar</h2>
+    <p>The radar measures best when the ball comes straight at it, or goes straight away from it. That is the whole secret.</p>
+  </div>
+  <div class="rd-card rd-main">
+    <h3>How it works, in one minute</h3>
+    <p>Think of an ambulance siren: the sound changes when it comes closer and when it goes away. The radar does the same with radio waves and turns that change into km/h.</p>
+    <svg viewBox="0 0 480 230" role="img" aria-label="Top view: the ball flies along a straight path; the radar, off to the side, only reads part of the speed." xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="rdA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+  <line x1="50" y1="30" x2="400" y2="205" style="stroke:var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="250" y1="130" x2="420" y2="130" style="stroke:var(--text)" stroke-width="3.5" marker-end="url(#rdA)"/>
+  <line x1="250" y1="130" x2="378" y2="194" style="stroke:var(--accent)" stroke-width="3.5" marker-end="url(#rdA)"/>
+  <line x1="410" y1="130" x2="378" y2="194" style="stroke:var(--muted)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="22" y="12" width="56" height="36" rx="9" style="fill:var(--panel2);stroke:var(--accent)" stroke-width="2"/>
+  <text x="50" y="37" text-anchor="middle" font-size="20">📡</text>
+  <text x="50" y="66" text-anchor="middle" style="fill:var(--muted)" font-size="13">radar</text>
+  <circle cx="250" cy="130" r="9" style="fill:var(--panel2);stroke:var(--text)" stroke-width="2"/>
+  <text x="250" y="112" text-anchor="middle" style="fill:var(--muted)" font-size="13">serve</text>
+  <text x="352" y="118" style="fill:var(--text)" font-size="13" font-weight="700">real speed</text>
+  <text x="318" y="216" style="fill:var(--accent)" font-size="13" font-weight="700">what the radar reads</text>
+</svg>
+    <p>But it only feels the part of the movement that points at it. If the serve flies <b>straight</b> to or from the radar, it reads the real speed. If it flies <b>across</b> the radar, it reads <b>less</b> than the real speed, never more.</p>
+  </div>
+  <div class="grid">
+    <div class="feat"><div class="ic">🎯</div><h3>Behind the server</h3><p>Put the radar behind the end line, lined up with the serve. Not at the side of the court.</p><div class="rd-app"><b>With the Bridge:</b> the phone stays next to the radar, so you can put it exactly there, with no cable to worry about.</div></div>
+    <div class="feat"><div class="ic">📏</div><h3>As far back as it still reads</h3><p>The farther back, the straighter the serve looks to the radar, and the more accurate the number. Move it back until it starts to miss serves, then come a little closer. Try it in the warm-up.</p><div class="rd-app"><b>With the Bridge:</b> Bluetooth only has to go from the radar to the phone, a few metres. Your gym's Wi-Fi takes the speed to the computer.</div></div>
+    <div class="feat"><div class="ic">🧱</div><h3>Out of the way, nothing in front</h3><p>Keep it away from players and balls, steady on a tripod, with nobody crossing in front of it. Anything that moves in front of the radar can show up as a reading.</p><div class="rd-app"><b>With RadarStudio:</b> every reading is saved and you tap <b>S</b> on the serve. Only that one goes to the screen, the video and your scout.</div></div>
+  </div>
+  <div class="rd-end"><p>The phone next to the radar, the radar where it reads best, the computer where you scout. That is the gold option just below.</p><a class="btn btn-primary" href="#bridge">See the gold option ↓</a></div>
+</div></section>
+
 <section id="bridge" class="alt"><div class="wrap">
 <style>
   .gold-badge{display:inline-block;background:#d9a514;color:#231a00;font-weight:800;font-size:13px;padding:4px 14px;border-radius:999px;margin-bottom:12px}
